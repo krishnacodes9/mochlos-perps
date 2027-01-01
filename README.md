@@ -1,5 +1,5 @@
 # Mochlos
-[![CI](https://github.com/nickthelegend/mochlos/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nickthelegend/mochlos/actions/workflows/ci.yml) [![Security scan](https://github.com/nickthelegend/mochlos/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/nickthelegend/mochlos/actions/workflows/codeql.yml) [![Tests 597](https://img.shields.io/badge/tests-597-blue)](#working-tests) ![Stellar testnet](https://img.shields.io/badge/Stellar-testnet-3452ad) [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![CI](https://github.com/krishnacodes9/mochlos-perps/actions/workflows/ci.yml/badge.svg?branch=perps-ui)](https://github.com/krishnacodes9/mochlos-perps/actions/workflows/ci.yml) [![Security scan](https://github.com/krishnacodes9/mochlos-perps/actions/workflows/codeql.yml/badge.svg?branch=perps-ui)](https://github.com/krishnacodes9/mochlos-perps/actions/workflows/codeql.yml) [![Tests 597](https://img.shields.io/badge/tests-597-blue)](#working-tests) ![Stellar testnet](https://img.shields.io/badge/Stellar-testnet-3452ad) [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **Trade ETFs and stocks with leverage, on Stellar.** 40 markets, long or short, up to 50x, 24/7.
 
@@ -136,7 +136,7 @@ You need [Node 22 or newer](https://nodejs.org) and git. No keys.
 
 ```bash
 npm install -g pnpm@10     # if you don't have pnpm
-git clone https://github.com/nickthelegend/mochlos && cd mochlos
+git clone https://github.com/krishnacodes9/mochlos-perps && cd mochlos-perps
 pnpm start                 # prints a link; then go to /trade/SPY
 ```
 
